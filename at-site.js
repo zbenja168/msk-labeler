@@ -13,7 +13,7 @@ window.AT_SITE = {
    "current": false
   },
   {
-   "label": "Games",
+   "label": "Study Games",
    "url": "https://zbenja168.github.io/msk-dragndrop/",
    "current": false
   },
@@ -30,6 +30,11 @@ window.AT_SITE = {
   {
    "label": "Practical",
    "url": "https://zbenja168.github.io/msk-practical/",
+   "current": false
+  },
+  {
+   "label": "Skin & MSK Brick Buzz",
+   "url": "https://zbenja168.github.io/BuzzCards/?c=msk",
    "current": false
   }
  ],

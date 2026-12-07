@@ -1,0 +1,280 @@
+{
+ "brick": 58,
+ "title": "Viral Infections of the Skin (2 of 2)",
+ "diagrams": [
+  {
+   "title": "VZV latency and reactivation along a sensory nerve (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/> <ellipse cx=\"150\" cy=\"260\" rx=\"80\" ry=\"65\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"3\"/> <path d=\"M110 215 Q150 245 190 215 Q170 260 195 305 Q150 275 105 305 Q130 260 110 215 Z\" fill=\"#d6c7a8\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <path d=\"M205 220 Q240 172 284 170\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\"/> <ellipse cx=\"310\" cy=\"170\" rx=\"28\" ry=\"18\" fill=\"#eab308\" stroke=\"#a16207\" stroke-width=\"3\"/> <path d=\"M338 172 Q385 185 402 238\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"6\"/> <path d=\"M205 300 Q300 315 402 248\" fill=\"none\" stroke=\"#d97706\" stroke-width=\"6\"/> <path d=\"M400 243 L520 245 Q590 250 640 232\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"7\"/> <rect x=\"640\" y=\"60\" width=\"80\" height=\"380\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"720\" y=\"60\" width=\"32\" height=\"380\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"642\" y=\"170\" width=\"108\" height=\"122\" fill=\"#ef4444\" opacity=\"0.18\"/> <path d=\"M640 232 Q680 225 722 200 M640 232 L722 230 M640 232 Q680 240 722 262\" fill=\"none\" stroke=\"#eab308\" stroke-width=\"3\"/> <ellipse cx=\"752\" cy=\"198\" rx=\"15\" ry=\"12\" fill=\"#eef7ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/> <ellipse cx=\"752\" cy=\"229\" rx=\"15\" ry=\"12\" fill=\"#eef7ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/> <ellipse cx=\"752\" cy=\"260\" rx=\"15\" ry=\"12\" fill=\"#eef7ff\" stroke=\"#3b82f6\" stroke-width=\"2\"/> <rect x=\"60\" y=\"375\" width=\"200\" height=\"110\" rx=\"40\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <line x1=\"160\" y1=\"378\" x2=\"160\" y2=\"482\" stroke=\"#7c6a4f\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/> <polygon points=\"162,410 258,396 258,426 162,440\" fill=\"#fca5a5\" stroke=\"#dc2626\" stroke-width=\"2\"/> <g fill=\"#eef7ff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"><circle cx=\"190\" cy=\"420\" r=\"4\"/><circle cx=\"200\" cy=\"414\" r=\"4\"/><circle cx=\"222\" cy=\"414\" r=\"4\"/><circle cx=\"235\" cy=\"408\" r=\"4\"/><circle cx=\"243\" cy=\"418\" r=\"4\"/></g> <g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"118\" y=\"183\">Posterior</text><text x=\"120\" y=\"345\">Anterior</text><text x=\"650\" y=\"50\">Skin (surface at right)</text><text x=\"270\" y=\"400\">Trunk, back view</text><text x=\"166\" y=\"392\" font-size=\"12\">Midline</text><text x=\"20\" y=\"30\">Cross-section, schematic</text></g>",
+   "labels": [
+    {
+     "name": "Dorsal root ganglion",
+     "accept": [
+      "DRG",
+      "sensory ganglion",
+      "spinal ganglion",
+      "dorsal root ganglia"
+     ],
+     "function": "Where VZV lies dormant for decades after chickenpox",
+     "x": 310,
+     "y": 170,
+     "lx": 310,
+     "ly": 95
+    },
+    {
+     "name": "Dorsal root",
+     "accept": [
+      "sensory root",
+      "posterior root",
+      "dorsal nerve root"
+     ],
+     "function": "Sensory input into the cord from the latency site",
+     "x": 243,
+     "y": 185,
+     "lx": 200,
+     "ly": 130
+    },
+    {
+     "name": "Ventral root",
+     "accept": [
+      "motor root",
+      "anterior root",
+      "ventral nerve root"
+     ],
+     "function": "Rarely involved; explains occasional motor weakness",
+     "x": 300,
+     "y": 300,
+     "lx": 300,
+     "ly": 350
+    },
+    {
+     "name": "Peripheral sensory nerve",
+     "accept": [
+      "sensory nerve",
+      "peripheral nerve",
+      "spinal nerve"
+     ],
+     "function": "Route the virus travels outward to reach the skin",
+     "x": 580,
+     "y": 247,
+     "lx": 560,
+     "ly": 330
+    },
+    {
+     "name": "Sensory nerve endings",
+     "accept": [
+      "nerve endings",
+      "sensory endings",
+      "nerve terminals"
+     ],
+     "function": "Entry point in chickenpox; exit point at reactivation",
+     "x": 716,
+     "y": 262,
+     "lx": 580,
+     "ly": 410
+    },
+    {
+     "name": "Grouped vesicles",
+     "accept": [
+      "vesicles",
+      "vesicle",
+      "blisters",
+      "grouped blisters"
+     ],
+     "function": "Clustered blisters erupting on a red, edematous base",
+     "x": 752,
+     "y": 229,
+     "lx": 560,
+     "ly": 140
+    },
+    {
+     "name": "Dermatome",
+     "accept": [
+      "dermatomal band",
+      "single dermatome"
+     ],
+     "function": "One-sided band of skin supplied by a single root",
+     "x": 240,
+     "y": 430,
+     "lx": 320,
+     "ly": 465
+    }
+   ]
+  },
+  {
+   "title": "Head sites of zoster and HSV (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/> <ellipse cx=\"245\" cy=\"260\" rx=\"20\" ry=\"45\" fill=\"#ecc39c\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"555\" cy=\"260\" rx=\"20\" ry=\"45\" fill=\"#ecc39c\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"400\" cy=\"250\" rx=\"150\" ry=\"195\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"3\"/> <path d=\"M400 58 Q345 60 302 100 Q276 126 268 160 L265 200 Q320 192 372 206 L388 296 L400 300 Z\" fill=\"#a78bfa\" opacity=\"0.45\"/> <path d=\"M372 240 L388 300 L400 312 L400 340 Q360 346 318 334 Q276 300 260 244 Q300 236 340 238 Z\" fill=\"#60a5fa\" opacity=\"0.45\"/> <line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"450\" stroke=\"#7c6a4f\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/> <path d=\"M305 195 Q340 182 375 195 M425 195 Q460 182 495 195\" fill=\"none\" stroke=\"#7c4a2a\" stroke-width=\"4\"/> <ellipse cx=\"340\" cy=\"222\" rx=\"32\" ry=\"14\" fill=\"#ffffff\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <ellipse cx=\"460\" cy=\"222\" rx=\"32\" ry=\"14\" fill=\"#ffffff\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <circle cx=\"340\" cy=\"222\" r=\"10\" fill=\"#7dd3fc\" stroke=\"#0369a1\" stroke-width=\"2\"/><circle cx=\"460\" cy=\"222\" r=\"10\" fill=\"#7dd3fc\" stroke=\"#0369a1\" stroke-width=\"2\"/> <circle cx=\"340\" cy=\"222\" r=\"4\" fill=\"#0b1220\"/><circle cx=\"460\" cy=\"222\" r=\"4\" fill=\"#0b1220\"/> <path d=\"M396 215 L380 296 Q400 312 420 296 L404 215\" fill=\"none\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <ellipse cx=\"400\" cy=\"362\" rx=\"48\" ry=\"13\" fill=\"#d9776a\" stroke=\"#9a3412\" stroke-width=\"2\"/> <line x1=\"354\" y1=\"362\" x2=\"446\" y2=\"362\" stroke=\"#9a3412\" stroke-width=\"2\"/> <g fill=\"#eef7ff\" stroke=\"#3b82f6\" stroke-width=\"1.5\"><circle cx=\"318\" cy=\"128\" r=\"5\"/><circle cx=\"330\" cy=\"138\" r=\"5\"/><circle cx=\"342\" cy=\"124\" r=\"5\"/><circle cx=\"352\" cy=\"146\" r=\"5\"/><circle cx=\"396\" cy=\"302\" r=\"4.5\"/><circle cx=\"243\" cy=\"244\" r=\"4\"/><circle cx=\"250\" cy=\"256\" r=\"4\"/><circle cx=\"240\" cy=\"266\" r=\"4\"/><circle cx=\"428\" cy=\"370\" r=\"4\"/><circle cx=\"436\" cy=\"366\" r=\"4\"/><circle cx=\"432\" cy=\"376\" r=\"4\"/></g> <g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"20\" y=\"30\">Front view, schematic</text><text x=\"180\" y=\"485\">Patient's right</text><text x=\"540\" y=\"485\">Patient's left</text><text x=\"408\" y=\"470\" font-size=\"12\">Midline</text></g>",
+   "labels": [
+    {
+     "name": "Ophthalmic division (V1) dermatome",
+     "accept": [
+      "V1",
+      "V1 dermatome",
+      "ophthalmic dermatome",
+      "ophthalmic division",
+      "CN V1"
+     ],
+     "function": "Zoster here is an emergency: eye exam within 12-24 hours",
+     "x": 320,
+     "y": 160,
+     "lx": 170,
+     "ly": 110
+    },
+    {
+     "name": "Maxillary division (V2) dermatome",
+     "accept": [
+      "V2",
+      "V2 dermatome",
+      "maxillary dermatome",
+      "maxillary division",
+      "CN V2"
+     ],
+     "function": "Zoster here can mimic a toothache; eye usually spared",
+     "x": 322,
+     "y": 295,
+     "lx": 160,
+     "ly": 340
+    },
+    {
+     "name": "Tip of the nose",
+     "accept": [
+      "nasal tip",
+      "nose tip",
+      "nose"
+     ],
+     "function": "A vesicle here (Hutchinson sign) predicts eye complications",
+     "x": 398,
+     "y": 303,
+     "lx": 540,
+     "ly": 330
+    },
+    {
+     "name": "Cornea",
+     "accept": [
+      "eye",
+      "ocular surface"
+     ],
+     "function": "Herpetic infection here shows dendrites and can blind",
+     "x": 338,
+     "y": 220,
+     "lx": 230,
+     "ly": 200
+    },
+    {
+     "name": "External ear",
+     "accept": [
+      "ear",
+      "auricle",
+      "ear canal",
+      "pinna"
+     ],
+     "function": "Vesicles here with facial palsy suggest geniculate zoster",
+     "x": 245,
+     "y": 255,
+     "lx": 130,
+     "ly": 262
+    },
+    {
+     "name": "Lips",
+     "accept": [
+      "lip",
+      "vermilion",
+      "orolabial"
+     ],
+     "function": "Classic recurrent site of HSV-1 cold sores",
+     "x": 432,
+     "y": 370,
+     "lx": 560,
+     "ly": 410
+    }
+   ]
+  },
+  {
+   "title": "HSV-infected skin and Tzanck smear (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/> <rect x=\"20\" y=\"116\" width=\"360\" height=\"8\" fill=\"#e9c9a3\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <rect x=\"20\" y=\"124\" width=\"360\" height=\"176\" fill=\"#f6e7d6\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"20\" y=\"300\" width=\"360\" height=\"170\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"25\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"59\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"93\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"127\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"142\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"263\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"278\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"297\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"312\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"331\" y=\"125\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"140\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"25\" y=\"160\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"175\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"59\" y=\"160\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"175\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"93\" y=\"160\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"175\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"297\" y=\"160\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"312\" cy=\"175\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"331\" y=\"160\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"175\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"25\" y=\"195\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"210\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"59\" y=\"195\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"210\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"297\" y=\"195\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"312\" cy=\"210\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"331\" y=\"195\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"210\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"25\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"59\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"93\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"263\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"278\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"297\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"312\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"331\" y=\"230\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"245\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"25\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"59\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"74\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"93\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"108\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"127\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"142\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"161\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"176\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"195\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"229\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"244\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"263\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"278\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"297\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"312\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/><rect x=\"331\" y=\"265\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#f1d3b3\" stroke=\"#b08968\" stroke-width=\"1.5\"/><circle cx=\"346\" cy=\"280\" r=\"6\" fill=\"#7c3aed\" opacity=\"0.7\"/> <ellipse cx=\"200\" cy=\"205\" rx=\"85\" ry=\"60\" fill=\"#e0f2fe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/> <ellipse cx=\"170\" cy=\"225\" rx=\"24\" ry=\"17\" fill=\"#f3d1e6\" stroke=\"#9d174d\" stroke-width=\"1.5\"/> <circle cx=\"160\" cy=\"223\" r=\"6\" fill=\"#fce7f3\" stroke=\"#4c1d95\" stroke-width=\"2\"/><circle cx=\"176\" cy=\"220\" r=\"6\" fill=\"#fce7f3\" stroke=\"#4c1d95\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"232\" r=\"6\" fill=\"#fce7f3\" stroke=\"#4c1d95\" stroke-width=\"2\"/> <ellipse cx=\"238\" cy=\"222\" rx=\"20\" ry=\"15\" fill=\"#f3d1e6\" stroke=\"#9d174d\" stroke-width=\"1.5\"/> <circle cx=\"231\" cy=\"221\" r=\"5.5\" fill=\"#fce7f3\" stroke=\"#4c1d95\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"223\" r=\"5.5\" fill=\"#fce7f3\" stroke=\"#4c1d95\" stroke-width=\"2\"/> <g fill=\"#1e3a8a\"><circle cx=\"140\" cy=\"318\" r=\"4\"/><circle cx=\"160\" cy=\"330\" r=\"4\"/><circle cx=\"182\" cy=\"322\" r=\"4\"/><circle cx=\"200\" cy=\"340\" r=\"4\"/><circle cx=\"222\" cy=\"326\" r=\"4\"/><circle cx=\"245\" cy=\"334\" r=\"4\"/><circle cx=\"262\" cy=\"320\" r=\"4\"/><circle cx=\"150\" cy=\"348\" r=\"4\"/><circle cx=\"190\" cy=\"356\" r=\"4\"/><circle cx=\"232\" cy=\"352\" r=\"4\"/><circle cx=\"270\" cy=\"344\" r=\"4\"/><circle cx=\"175\" cy=\"312\" r=\"4\"/><circle cx=\"212\" cy=\"312\" r=\"4\"/></g> <line x1=\"258\" y1=\"215\" x2=\"460\" y2=\"170\" stroke=\"#7c6a4f\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/> <line x1=\"258\" y1=\"230\" x2=\"460\" y2=\"360\" stroke=\"#7c6a4f\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/> <ellipse cx=\"600\" cy=\"260\" rx=\"150\" ry=\"120\" fill=\"#f3d1e6\" stroke=\"#9d174d\" stroke-width=\"3\"/> <circle cx=\"545\" cy=\"235\" r=\"42\" fill=\"#fdf2f8\" stroke=\"#4c1d95\" stroke-width=\"9\"/> <circle cx=\"545\" cy=\"235\" r=\"22\" fill=\"#f43f5e\" stroke=\"#be123c\" stroke-width=\"2\"/> <circle cx=\"625\" cy=\"210\" r=\"42\" fill=\"#fdf2f8\" stroke=\"#4c1d95\" stroke-width=\"9\"/> <circle cx=\"625\" cy=\"210\" r=\"22\" fill=\"#f43f5e\" stroke=\"#be123c\" stroke-width=\"2\"/> <circle cx=\"615\" cy=\"305\" r=\"42\" fill=\"#fdf2f8\" stroke=\"#4c1d95\" stroke-width=\"9\"/> <circle cx=\"615\" cy=\"305\" r=\"22\" fill=\"#f43f5e\" stroke=\"#be123c\" stroke-width=\"2\"/> <g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"30\" y=\"105\">Skin section</text><text x=\"480\" y=\"420\">Smear, magnified</text><text x=\"30\" y=\"490\">Schematic, not to scale</text></g>",
+   "labels": [
+    {
+     "name": "Intraepidermal vesicle",
+     "accept": [
+      "vesicle",
+      "blister",
+      "epidermal vesicle"
+     ],
+     "function": "Fluid-filled blister whose base is scraped for the smear",
+     "x": 205,
+     "y": 175,
+     "lx": 130,
+     "ly": 60
+    },
+    {
+     "name": "Multinucleated giant cell",
+     "accept": [
+      "giant cell",
+      "multinucleate giant cell",
+      "syncytium"
+     ],
+     "function": "Fused infected epithelial cells; seen in both HSV and VZV",
+     "x": 700,
+     "y": 330,
+     "lx": 730,
+     "ly": 440
+    },
+    {
+     "name": "Eosinophilic intranuclear inclusion",
+     "accept": [
+      "intranuclear inclusion",
+      "inclusion body",
+      "viral inclusion",
+      "Cowdry A body"
+     ],
+     "function": "Pink viral material occupying the center",
+     "x": 545,
+     "y": 235,
+     "lx": 470,
+     "ly": 60
+    },
+    {
+     "name": "Marginated chromatin",
+     "accept": [
+      "chromatin",
+      "peripheral chromatin",
+      "margination"
+     ],
+     "function": "Host DNA shoved to the rim, leaving a clear halo",
+     "x": 625,
+     "y": 168,
+     "lx": 680,
+     "ly": 60
+    },
+    {
+     "name": "Normal keratinocyte",
+     "accept": [
+      "keratinocyte",
+      "uninfected keratinocyte",
+      "epithelial cell"
+     ],
+     "function": "Uninfected epithelial cell with a single normal nucleus",
+     "x": 346,
+     "y": 140,
+     "lx": 330,
+     "ly": 60
+    },
+    {
+     "name": "Inflammatory infiltrate",
+     "accept": [
+      "inflammatory cells",
+      "inflammation",
+      "infiltrate"
+     ],
+     "function": "Host response to the infection in the underlying tissue",
+     "x": 200,
+     "y": 340,
+     "lx": 200,
+     "ly": 430
+    }
+   ]
+  }
+ ]
+}

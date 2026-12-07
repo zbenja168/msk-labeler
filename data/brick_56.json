@@ -1,0 +1,184 @@
+{
+ "brick": 56,
+ "title": "Bacterial Infections of the Skin and Soft Tissue",
+ "diagrams": [
+  {
+   "title": "Bacterial skin infections by skin level (schematic)",
+   "viewBox": "0 0 800 520",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"520\" fill=\"#f8f5ee\"/> <rect x=\"20\" y=\"380\" width=\"760\" height=\"125\" fill=\"#e07a5f\" stroke=\"#9a3412\" stroke-width=\"3\"/> <g stroke=\"#9a3412\" stroke-width=\"1.5\" opacity=\"0.6\"><line x1=\"20\" y1=\"405\" x2=\"780\" y2=\"405\"/><line x1=\"20\" y1=\"430\" x2=\"780\" y2=\"430\"/><line x1=\"20\" y1=\"455\" x2=\"780\" y2=\"455\"/><line x1=\"20\" y1=\"480\" x2=\"780\" y2=\"480\"/></g> <rect x=\"20\" y=\"270\" width=\"760\" height=\"92\" fill=\"#fde9b8\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <g fill=\"#fef3c7\" stroke=\"#d6b77a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"295\" rx=\"26\" ry=\"17\"/><ellipse cx=\"110\" cy=\"335\" rx=\"26\" ry=\"17\"/><ellipse cx=\"170\" cy=\"298\" rx=\"26\" ry=\"17\"/><ellipse cx=\"240\" cy=\"338\" rx=\"26\" ry=\"17\"/><ellipse cx=\"300\" cy=\"300\" rx=\"26\" ry=\"17\"/><ellipse cx=\"620\" cy=\"300\" rx=\"26\" ry=\"17\"/><ellipse cx=\"720\" cy=\"300\" rx=\"26\" ry=\"17\"/><ellipse cx=\"760\" cy=\"340\" rx=\"26\" ry=\"17\"/><ellipse cx=\"640\" cy=\"340\" rx=\"26\" ry=\"17\"/></g> <rect x=\"20\" y=\"362\" width=\"760\" height=\"18\" fill=\"#f5f0e1\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <rect x=\"20\" y=\"140\" width=\"760\" height=\"130\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <line x1=\"20\" y1=\"195\" x2=\"780\" y2=\"195\" stroke=\"#c4a184\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/> <rect x=\"20\" y=\"110\" width=\"760\" height=\"30\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"100\" cy=\"124\" rx=\"24\" ry=\"9\" fill=\"#fef9c3\" stroke=\"#a16207\" stroke-width=\"2\"/> <path d=\"M66 112 Q80 100 100 104 Q122 100 136 112 Z\" fill=\"#f59e0b\" stroke=\"#a16207\" stroke-width=\"2\"/> <path d=\"M204 110 L204 250 L216 250 L216 110 Z\" fill=\"#c08457\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <ellipse cx=\"210\" cy=\"256\" rx=\"13\" ry=\"11\" fill=\"#c08457\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <path d=\"M210 112 Q206 80 222 48\" fill=\"none\" stroke=\"#4a2a12\" stroke-width=\"4\"/> <circle cx=\"210\" cy=\"140\" r=\"17\" fill=\"#fde68a\" stroke=\"#dc2626\" stroke-width=\"4\"/> <rect x=\"290\" y=\"141\" width=\"140\" height=\"54\" fill=\"#ef4444\" opacity=\"0.5\" stroke=\"#b91c1c\" stroke-width=\"3\"/> <path d=\"M280 172 Q320 160 360 175 T440 172 T500 178\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"4\"/> <ellipse cx=\"530\" cy=\"275\" rx=\"95\" ry=\"80\" fill=\"#dc2626\" opacity=\"0.12\"/> <ellipse cx=\"530\" cy=\"275\" rx=\"70\" ry=\"58\" fill=\"#dc2626\" opacity=\"0.15\"/> <ellipse cx=\"530\" cy=\"275\" rx=\"42\" ry=\"36\" fill=\"#dc2626\" opacity=\"0.15\"/> <path d=\"M612 111 Q680 62 748 111 Z\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"680\" cy=\"230\" rx=\"46\" ry=\"60\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"/> <path d=\"M680 170 L680 92\" stroke=\"#b45309\" stroke-width=\"5\"/> <circle cx=\"680\" cy=\"88\" r=\"7\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/> <rect x=\"300\" y=\"362\" width=\"250\" height=\"18\" fill=\"#57534e\" stroke=\"#292524\" stroke-width=\"2\"/> <path d=\"M300 362 Q425 345 550 362\" fill=\"none\" stroke=\"#78716c\" stroke-width=\"3\" stroke-dasharray=\"5 4\"/> <rect x=\"630\" y=\"392\" width=\"130\" height=\"100\" rx=\"12\" fill=\"#7f1d1d\" opacity=\"0.55\"/> <g fill=\"#f8f5ee\" stroke=\"#3b1d0a\" stroke-width=\"1.5\"><circle cx=\"650\" cy=\"410\" r=\"6\"/><circle cx=\"672\" cy=\"425\" r=\"8\"/><circle cx=\"700\" cy=\"405\" r=\"5\"/><circle cx=\"735\" cy=\"420\" r=\"7\"/><circle cx=\"655\" cy=\"470\" r=\"7\"/><circle cx=\"742\" cy=\"470\" r=\"6\"/><circle cx=\"725\" cy=\"448\" r=\"5\"/><circle cx=\"665\" cy=\"448\" r=\"4\"/></g> <g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"30\" y=\"40\">Skin surface above</text><text x=\"560\" y=\"40\">Schematic, not to scale</text><text x=\"30\" y=\"500\" fill=\"#fff\">Deep</text></g>",
+   "labels": [
+    {
+     "name": "Impetigo",
+     "accept": [
+      "non-bullous impetigo",
+      "bullous impetigo"
+     ],
+     "function": "Honey-colored crusts; most common superficial infection in children",
+     "x": 100,
+     "y": 122,
+     "lx": 100,
+     "ly": 70
+    },
+    {
+     "name": "Folliculitis",
+     "accept": [
+      "staphylococcal folliculitis",
+      "hot tub folliculitis"
+     ],
+     "function": "Pustules at hair openings; Staph, or Pseudomonas from hot tubs",
+     "x": 210,
+     "y": 140,
+     "lx": 150,
+     "ly": 200
+    },
+    {
+     "name": "Erysipelas",
+     "accept": [],
+     "function": "Raised sharp border, often on the face; S pyogenes",
+     "x": 360,
+     "y": 155,
+     "lx": 360,
+     "ly": 80
+    },
+    {
+     "name": "Cellulitis",
+     "accept": [],
+     "function": "Ill-defined warm, red, painful swelling, usually one leg",
+     "x": 530,
+     "y": 275
+    },
+    {
+     "name": "Abscess",
+     "accept": [
+      "boil",
+      "pus collection"
+     ],
+     "function": "Fluctuant pus pocket; incision and drainage always needed",
+     "x": 680,
+     "y": 235
+    },
+    {
+     "name": "Necrotizing fasciitis",
+     "accept": [
+      "nec fasc",
+      "necrotising fasciitis"
+     ],
+     "function": "Pain out of proportion, edema beyond erythema; spares muscle",
+     "x": 425,
+     "y": 371,
+     "lx": 425,
+     "ly": 320
+    },
+    {
+     "name": "Gas gangrene",
+     "accept": [
+      "clostridial myonecrosis",
+      "myonecrosis"
+     ],
+     "function": "Clostridium perfringens alpha toxin destroys tissue; crepitus",
+     "x": 695,
+     "y": 440
+    }
+   ]
+  },
+  {
+   "title": "Abscess types and incision and drainage (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/> <rect x=\"20\" y=\"290\" width=\"760\" height=\"190\" fill=\"#fde9b8\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <rect x=\"20\" y=\"170\" width=\"760\" height=\"120\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"20\" y=\"150\" width=\"760\" height=\"20\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"250\" cy=\"235\" rx=\"150\" ry=\"110\" fill=\"#dc2626\" opacity=\"0.13\"/> <ellipse cx=\"250\" cy=\"235\" rx=\"120\" ry=\"85\" fill=\"#dc2626\" opacity=\"0.12\"/> <path d=\"M120 151 Q250 70 380 151 Z\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"250\" cy=\"225\" rx=\"80\" ry=\"60\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"/> <circle cx=\"250\" cy=\"112\" r=\"9\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/> <ellipse cx=\"250\" cy=\"116\" rx=\"52\" ry=\"11\" fill=\"none\" stroke=\"#fffaf0\" stroke-width=\"6\" stroke-dasharray=\"7 4\"/> <ellipse cx=\"250\" cy=\"116\" rx=\"52\" ry=\"11\" fill=\"none\" stroke=\"#a8a29e\" stroke-width=\"1.5\" stroke-dasharray=\"7 4\"/> <polygon points=\"250,104 243,72 250,58 257,72\" fill=\"#cbd5e1\" stroke=\"#475569\" stroke-width=\"2\"/> <rect x=\"246\" y=\"18\" width=\"8\" height=\"40\" fill=\"#64748b\" stroke=\"#334155\" stroke-width=\"1.5\"/> <line x1=\"112\" y1=\"160\" x2=\"66\" y2=\"108\" stroke=\"#475569\" stroke-width=\"3\"/> <rect x=\"59\" y=\"78\" width=\"14\" height=\"32\" fill=\"#e0f2fe\" stroke=\"#475569\" stroke-width=\"2\" transform=\"rotate(42 66 108)\"/> <circle cx=\"112\" cy=\"162\" r=\"5\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"1.5\"/> <line x1=\"388\" y1=\"160\" x2=\"434\" y2=\"108\" stroke=\"#475569\" stroke-width=\"3\"/> <rect x=\"427\" y=\"78\" width=\"14\" height=\"32\" fill=\"#e0f2fe\" stroke=\"#475569\" stroke-width=\"2\" transform=\"rotate(-42 434 108)\"/> <circle cx=\"388\" cy=\"162\" r=\"5\" fill=\"#38bdf8\" stroke=\"#0369a1\" stroke-width=\"1.5\"/> <path d=\"M484 151 L484 268 L496 268 L496 151 Z\" fill=\"#c08457\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <ellipse cx=\"490\" cy=\"272\" rx=\"13\" ry=\"11\" fill=\"#c08457\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <path d=\"M490 152 Q486 120 500 90\" fill=\"none\" stroke=\"#4a2a12\" stroke-width=\"4\"/> <circle cx=\"490\" cy=\"205\" r=\"26\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\" opacity=\"0.92\"/> <path d=\"M484 151 L484 268 L496 268 L496 151\" fill=\"none\" stroke=\"#7c4a2a\" stroke-width=\"2\"/> <g fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"3\"><ellipse cx=\"610\" cy=\"235\" rx=\"34\" ry=\"30\"/><ellipse cx=\"665\" cy=\"255\" rx=\"38\" ry=\"34\"/><ellipse cx=\"720\" cy=\"232\" rx=\"32\" ry=\"30\"/></g> <g fill=\"#fde68a\" stroke=\"none\"><rect x=\"625\" y=\"228\" width=\"40\" height=\"26\"/><rect x=\"680\" y=\"230\" width=\"36\" height=\"24\"/></g> <g stroke=\"#b45309\" stroke-width=\"6\" fill=\"none\"><path d=\"M605 206 L600 152\"/><path d=\"M665 222 L668 152\"/><path d=\"M724 203 L730 152\"/></g> <g fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"><circle cx=\"600\" cy=\"149\" r=\"6\"/><circle cx=\"668\" cy=\"149\" r=\"6\"/><circle cx=\"730\" cy=\"149\" r=\"6\"/></g> <g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"560\" y=\"470\">Schematic, not to scale</text><text x=\"30\" y=\"470\">Deeper fat</text></g>",
+   "labels": [
+    {
+     "name": "Pus cavity",
+     "accept": [
+      "abscess cavity",
+      "pus",
+      "abscess center"
+     ],
+     "function": "Center lacks blood supply, so antibiotics never reach it",
+     "x": 250,
+     "y": 235
+    },
+    {
+     "name": "Ring of desquamation",
+     "accept": [
+      "desquamation",
+      "peeling ring",
+      "scaling ring"
+     ],
+     "function": "Dry peeling skin around the center: a key diagnostic clue",
+     "x": 199,
+     "y": 118,
+     "lx": 150,
+     "ly": 95
+    },
+    {
+     "name": "Surrounding cellulitis",
+     "accept": [
+      "cellulitis"
+     ],
+     "function": "Spreading infection around the pus that also needs antibiotics",
+     "x": 140,
+     "y": 285,
+     "lx": 90,
+     "ly": 330
+    },
+    {
+     "name": "Lidocaine with epinephrine",
+     "accept": [
+      "local anesthetic",
+      "lidocaine",
+      "ring block",
+      "anesthetic injection"
+     ],
+     "function": "Given in a ring around the lesion, never into it",
+     "x": 388,
+     "y": 162,
+     "lx": 395,
+     "ly": 60
+    },
+    {
+     "name": "11 blade",
+     "accept": [
+      "scalpel",
+      "number 11 blade",
+      "11 blade scalpel"
+     ],
+     "function": "Inserted into the center so the pus flows out freely",
+     "x": 250,
+     "y": 75,
+     "lx": 320,
+     "ly": 45
+    },
+    {
+     "name": "Hair follicle",
+     "accept": [
+      "follicle"
+     ],
+     "function": "Its infection breaking through the wall seeds the deeper pus",
+     "x": 490,
+     "y": 272,
+     "lx": 540,
+     "ly": 330
+    },
+    {
+     "name": "Furuncle",
+     "accept": [
+      "boil",
+      "small abscess"
+     ],
+     "function": "A single small abscess, not an interconnected cluster",
+     "x": 490,
+     "y": 210,
+     "lx": 430,
+     "ly": 250
+    },
+    {
+     "name": "Carbuncle",
+     "accept": [],
+     "function": "Interconnected pus pockets draining through several openings",
+     "x": 665,
+     "y": 260
+    }
+   ]
+  }
+ ]
+}

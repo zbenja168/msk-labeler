@@ -1,0 +1,224 @@
+{
+ "brick": 57,
+ "title": "Viral Infections of the Skin (1 of 2)",
+ "diagrams": [
+  {
+   "title": "Viral skin lesions in cross-section: wart, molluscum, hand-foot-mouth (schematic)",
+   "viewBox": "0 0 900 480",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#f8f5ee\"/> <rect x=\"20\" y=\"250\" width=\"270\" height=\"190\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"315\" y=\"250\" width=\"270\" height=\"190\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <rect x=\"610\" y=\"250\" width=\"270\" height=\"190\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <path d=\"M20 200 L75 200 L85 140 L100 120 L115 135 L130 105 L145 128 L160 100 L175 126 L190 104 L205 132 L220 118 L235 140 L245 200 L290 200 L290 250 L245 250 Q230 300 155 305 Q80 300 65 250 L20 250 Z\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <polygon points=\"85,140 100,120 115,135 130,105 145,128 160,100 175,126 190,104 205,132 220,118 235,140 235,162 220,140 205,154 190,126 175,148 160,122 145,150 130,127 115,157 100,142 85,162\" fill=\"#fdf6e3\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <path d=\"M108 300 L110 165 Q115 155 120 165 L122 300 Z\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <path d=\"M113 300 L113 165 M117 300 L117 165\" stroke=\"#dc2626\" stroke-width=\"2\"/> <circle cx=\"115\" cy=\"163\" r=\"5.5\" fill=\"#1f1209\"/> <path d=\"M153 300 L155 158 Q160 148 165 158 L167 300 Z\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <path d=\"M158 300 L158 158 M162 300 L162 158\" stroke=\"#dc2626\" stroke-width=\"2\"/> <circle cx=\"160\" cy=\"156\" r=\"5.5\" fill=\"#1f1209\"/> <path d=\"M198 300 L200 165 Q205 155 210 165 L212 300 Z\" fill=\"#f6dcc4\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <path d=\"M203 300 L203 165 M207 300 L207 165\" stroke=\"#dc2626\" stroke-width=\"2\"/> <circle cx=\"205\" cy=\"163\" r=\"5.5\" fill=\"#1f1209\"/> <ellipse cx=\"138\" cy=\"170\" rx=\"9\" ry=\"7\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"138\" cy=\"170\" r=\"2.8\" fill=\"#4a2a12\"/> <ellipse cx=\"182\" cy=\"170\" rx=\"9\" ry=\"7\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"182\" cy=\"170\" r=\"2.8\" fill=\"#4a2a12\"/> <ellipse cx=\"226\" cy=\"172\" rx=\"9\" ry=\"7\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"172\" r=\"2.8\" fill=\"#4a2a12\"/> <ellipse cx=\"93\" cy=\"172\" rx=\"9\" ry=\"7\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"93\" cy=\"172\" r=\"2.8\" fill=\"#4a2a12\"/> <path d=\"M315 200 L360 200 Q368 122 428 120 Q444 122 450 165 Q456 122 472 120 Q532 122 540 200 L585 200 L585 250 L540 250 Q530 335 450 340 Q370 335 360 250 L315 250 Z\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <path d=\"M362 205 Q368 130 428 128 Q442 132 446 170\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" opacity=\"0.7\"/> <ellipse cx=\"405\" cy=\"255\" rx=\"32\" ry=\"58\" fill=\"#f3e3d3\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <ellipse cx=\"393\" cy=\"225\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"415\" cy=\"233\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"395\" cy=\"255\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"417\" cy=\"263\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"399\" cy=\"283\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"415\" cy=\"289\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"405\" cy=\"209\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"495\" cy=\"255\" rx=\"32\" ry=\"58\" fill=\"#f3e3d3\" stroke=\"#9a6b4a\" stroke-width=\"1.5\"/> <ellipse cx=\"483\" cy=\"225\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"505\" cy=\"233\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"485\" cy=\"255\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"507\" cy=\"263\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"489\" cy=\"283\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"505\" cy=\"289\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <ellipse cx=\"495\" cy=\"209\" rx=\"9\" ry=\"7\" fill=\"#b4508f\" stroke=\"#7e2a63\" stroke-width=\"1\"/> <rect x=\"610\" y=\"200\" width=\"270\" height=\"50\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <path d=\"M672 200 L700 200 M790 200 L818 200\" stroke=\"#dc2626\" stroke-width=\"8\" stroke-linecap=\"round\"/> <ellipse cx=\"745\" cy=\"268\" rx=\"70\" ry=\"16\" fill=\"#f87171\" opacity=\"0.35\"/> <path d=\"M700 202 Q705 158 745 156 Q785 158 790 202 Z\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <ellipse cx=\"745\" cy=\"200\" rx=\"40\" ry=\"26\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"2\"/> <text x=\"28\" y=\"30\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"18\" font-weight=\"700\">A</text> <text x=\"323\" y=\"30\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"18\" font-weight=\"700\">B</text> <text x=\"618\" y=\"30\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"18\" font-weight=\"700\">C</text> <text x=\"450\" y=\"470\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"14\" text-anchor=\"middle\">Schematic cross-sections, not to scale</text>",
+   "labels": [
+    {
+     "name": "Hyperkeratosis",
+     "accept": [
+      "hyperkeratotic layer",
+      "thickened keratin"
+     ],
+     "function": "Thickened keratin layer on the surface of a wart",
+     "x": 160,
+     "y": 112,
+     "lx": 160,
+     "ly": 55
+    },
+    {
+     "name": "Thrombosed capillary",
+     "accept": [
+      "thrombosed capillaries",
+      "black dots",
+      "black dot"
+     ],
+     "function": "Seen as tiny black dots; gives pinpoint bleeding on paring",
+     "x": 205,
+     "y": 163,
+     "lx": 275,
+     "ly": 110
+    },
+    {
+     "name": "Koilocyte",
+     "accept": [
+      "koilocytes"
+     ],
+     "function": "Hallmark wart cell: upper keratinocyte, pyknotic dark nucleus",
+     "x": 93,
+     "y": 172,
+     "lx": 45,
+     "ly": 110
+    },
+    {
+     "name": "Epidermal hyperplasia",
+     "accept": [
+      "acanthosis",
+      "epidermal thickening"
+     ],
+     "function": "Symmetric keratinocyte overgrowth driven by HPV",
+     "x": 137,
+     "y": 280,
+     "lx": 70,
+     "ly": 360
+    },
+    {
+     "name": "Central umbilication",
+     "accept": [
+      "umbilication",
+      "umbilicated center",
+      "central dell"
+     ],
+     "function": "Central dip of a pearly poxvirus papule",
+     "x": 450,
+     "y": 158,
+     "lx": 450,
+     "ly": 70
+    },
+    {
+     "name": "Molluscum bodies",
+     "accept": [
+      "Henderson-Paterson bodies",
+      "Henderson-Patterson bodies",
+      "molluscum body",
+      "inclusion bodies"
+     ],
+     "function": "Eosinophilic cytoplasmic inclusions within keratinocytes",
+     "x": 405,
+     "y": 255,
+     "lx": 420,
+     "ly": 405
+    },
+    {
+     "name": "Vesicle",
+     "accept": [
+      "oval vesicle",
+      "HFMD vesicle",
+      "blister"
+     ],
+     "function": "Oval fluid-filled HFMD lesion that later peels in sheets",
+     "x": 745,
+     "y": 198,
+     "lx": 745,
+     "ly": 95
+    },
+    {
+     "name": "Erythematous halo",
+     "accept": [
+      "red halo",
+      "halo of erythema",
+      "halo"
+     ],
+     "function": "Thin red rim surrounding the coxsackievirus lesion",
+     "x": 810,
+     "y": 200,
+     "lx": 850,
+     "ly": 140
+    }
+   ]
+  },
+  {
+   "title": "Where to look: viral skin findings on a child (anterior, schematic)",
+   "viewBox": "0 0 800 560",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"560\" fill=\"#f8f5ee\"/> <line x1=\"290\" y1=\"345\" x2=\"285\" y2=\"500\" stroke=\"#9a6b4a\" stroke-width=\"45\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"345\" x2=\"285\" y2=\"500\" stroke=\"#f1d3b3\" stroke-width=\"40\" stroke-linecap=\"round\"/> <line x1=\"370\" y1=\"345\" x2=\"375\" y2=\"500\" stroke=\"#9a6b4a\" stroke-width=\"45\" stroke-linecap=\"round\"/><line x1=\"370\" y1=\"345\" x2=\"375\" y2=\"500\" stroke=\"#f1d3b3\" stroke-width=\"40\" stroke-linecap=\"round\"/> <ellipse cx=\"278\" cy=\"515\" rx=\"30\" ry=\"14\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/><ellipse cx=\"382\" cy=\"515\" rx=\"30\" ry=\"14\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <line x1=\"262\" y1=\"190\" x2=\"175\" y2=\"330\" stroke=\"#9a6b4a\" stroke-width=\"39\" stroke-linecap=\"round\"/><line x1=\"262\" y1=\"190\" x2=\"175\" y2=\"330\" stroke=\"#f1d3b3\" stroke-width=\"34\" stroke-linecap=\"round\"/> <line x1=\"398\" y1=\"190\" x2=\"485\" y2=\"330\" stroke=\"#9a6b4a\" stroke-width=\"39\" stroke-linecap=\"round\"/><line x1=\"398\" y1=\"190\" x2=\"485\" y2=\"330\" stroke=\"#f1d3b3\" stroke-width=\"34\" stroke-linecap=\"round\"/> <rect x=\"258\" y=\"168\" width=\"144\" height=\"182\" rx=\"28\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <circle cx=\"168\" cy=\"345\" r=\"24\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/><circle cx=\"492\" cy=\"345\" r=\"24\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <path d=\"M150 362 l-10 18 M162 368 l-4 20 M176 368 l3 20 M188 360 l9 16\" stroke=\"#9a6b4a\" stroke-width=\"7\" stroke-linecap=\"round\"/> <path d=\"M510 360 l10 18 M498 368 l4 20 M484 368 l-3 20 M472 360 l-9 16\" stroke=\"#9a6b4a\" stroke-width=\"7\" stroke-linecap=\"round\"/> <rect x=\"316\" y=\"146\" width=\"28\" height=\"26\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <ellipse cx=\"275\" cy=\"98\" rx=\"9\" ry=\"15\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/><ellipse cx=\"385\" cy=\"98\" rx=\"9\" ry=\"15\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <circle cx=\"330\" cy=\"95\" r=\"55\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <path d=\"M277 82 Q285 32 330 38 Q378 32 384 82 Q360 58 330 60 Q300 58 277 82 Z\" fill=\"#6b4226\" stroke=\"#4a2a12\" stroke-width=\"2\"/> <circle cx=\"312\" cy=\"90\" r=\"4\" fill=\"#3b1d0a\"/><circle cx=\"348\" cy=\"90\" r=\"4\" fill=\"#3b1d0a\"/> <path d=\"M318 127 Q330 136 342 127\" fill=\"none\" stroke=\"#9a3412\" stroke-width=\"2.5\"/> <ellipse cx=\"302\" cy=\"112\" rx=\"15\" ry=\"10\" fill=\"#ef4444\" opacity=\"0.55\"/><ellipse cx=\"358\" cy=\"112\" rx=\"15\" ry=\"10\" fill=\"#ef4444\" opacity=\"0.55\"/> <ellipse cx=\"290\" cy=\"195\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"315\" cy=\"188\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"345\" cy=\"192\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"372\" cy=\"198\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"300\" cy=\"218\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"330\" cy=\"210\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"360\" cy=\"222\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"285\" cy=\"240\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"318\" cy=\"236\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"350\" cy=\"244\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"378\" cy=\"236\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <ellipse cx=\"330\" cy=\"170\" rx=\"6\" ry=\"4.5\" fill=\"#f472b6\" opacity=\"0.7\"/> <circle cx=\"212\" cy=\"258\" r=\"5\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"212\" cy=\"258\" r=\"1.4\" fill=\"#7c6a4f\"/> <circle cx=\"222\" cy=\"250\" r=\"5\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"222\" cy=\"250\" r=\"1.4\" fill=\"#7c6a4f\"/> <circle cx=\"206\" cy=\"270\" r=\"5\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"206\" cy=\"270\" r=\"1.4\" fill=\"#7c6a4f\"/> <circle cx=\"226\" cy=\"266\" r=\"5\" fill=\"#fffaf0\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/><circle cx=\"226\" cy=\"266\" r=\"1.4\" fill=\"#7c6a4f\"/> <ellipse cx=\"160\" cy=\"338\" rx=\"5\" ry=\"3.5\" fill=\"#fef9c3\" stroke=\"#dc2626\" stroke-width=\"2\"/> <ellipse cx=\"176\" cy=\"348\" rx=\"5\" ry=\"3.5\" fill=\"#fef9c3\" stroke=\"#dc2626\" stroke-width=\"2\"/> <ellipse cx=\"164\" cy=\"354\" rx=\"5\" ry=\"3.5\" fill=\"#fef9c3\" stroke=\"#dc2626\" stroke-width=\"2\"/> <circle cx=\"500\" cy=\"340\" r=\"8\" fill=\"#d6b28a\" stroke=\"#7c4a2a\" stroke-width=\"2\"/><circle cx=\"498\" cy=\"338\" r=\"1.5\" fill=\"#1f1209\"/><circle cx=\"503\" cy=\"342\" r=\"1.5\" fill=\"#1f1209\"/> <g fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" opacity=\"0.75\"><path d=\"M360 370 q8 -8 16 0 q8 8 16 0 M358 386 q8 8 16 0 q8 -8 18 2 M360 402 q8 -8 16 0 q8 8 16 0 M362 418 q8 8 16 0 q8 -8 16 0\"/><circle cx=\"368\" cy=\"394\" r=\"5\"/><circle cx=\"384\" cy=\"410\" r=\"5\"/><circle cx=\"384\" cy=\"378\" r=\"5\"/></g> <line x1=\"342\" y1=\"130\" x2=\"590\" y2=\"130\" stroke=\"#7c6a4f\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\"/> <circle cx=\"665\" cy=\"130\" r=\"78\" fill=\"#fde2e2\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <ellipse cx=\"665\" cy=\"130\" rx=\"60\" ry=\"46\" fill=\"#f4a6a6\" stroke=\"#9a3412\" stroke-width=\"2\"/> <rect x=\"625\" y=\"86\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#fffaf0\" stroke=\"#a8a29e\"/><rect x=\"625\" y=\"162\" width=\"80\" height=\"12\" rx=\"4\" fill=\"#fffaf0\" stroke=\"#a8a29e\"/> <ellipse cx=\"665\" cy=\"136\" rx=\"26\" ry=\"14\" fill=\"#e07a7a\"/> <circle cx=\"618\" cy=\"118\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"624\" cy=\"132\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"616\" cy=\"144\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"628\" cy=\"150\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"712\" cy=\"124\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"706\" cy=\"140\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <circle cx=\"714\" cy=\"150\" r=\"2.6\" fill=\"#ffffff\" stroke=\"#e5e7eb\"/> <text x=\"665\" y=\"232\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"14\" text-anchor=\"middle\">Mouth (inset)</text> <line x1=\"182\" y1=\"385\" x2=\"270\" y2=\"545\" stroke=\"none\"/> <circle cx=\"665\" cy=\"390\" r=\"78\" fill=\"#f3ede1\" stroke=\"#7c6a4f\" stroke-width=\"2.5\"/> <rect x=\"630\" y=\"325\" width=\"70\" height=\"140\" rx=\"35\" fill=\"#f1d3b3\" stroke=\"#9a6b4a\" stroke-width=\"2.5\"/> <rect x=\"642\" y=\"336\" width=\"46\" height=\"56\" rx=\"18\" fill=\"#fde7e7\" stroke=\"#a8a29e\" stroke-width=\"2\"/> <path d=\"M642 398 Q665 392 688 398\" fill=\"none\" stroke=\"#3b1d0a\" stroke-width=\"3\"/> <rect x=\"646\" y=\"404\" width=\"38\" height=\"16\" rx=\"6\" fill=\"#fff1f1\" stroke=\"#a8a29e\" stroke-width=\"1.5\"/> <path d=\"M636 428 Q665 418 694 428\" fill=\"none\" stroke=\"#9a6b4a\" stroke-width=\"2\"/> <text x=\"665\" y=\"492\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"14\" text-anchor=\"middle\">Fingertip (inset)</text> <text x=\"330\" y=\"548\" font-family=\"Segoe UI\" fill=\"#3b1d0a\" font-size=\"14\" text-anchor=\"middle\">Child, anterior view (schematic)</text>",
+   "labels": [
+    {
+     "name": "Slapped-cheek rash",
+     "accept": [
+      "slapped cheek",
+      "slapped cheeks",
+      "malar rash"
+     ],
+     "function": "Malar rash of parvovirus B19 after a 7-10 day lull",
+     "x": 302,
+     "y": 112,
+     "lx": 215,
+     "ly": 100
+    },
+    {
+     "name": "Koplik spots",
+     "accept": [
+      "koplik spot",
+      "koplik's spots"
+     ],
+     "function": "1-2 mm white oral spots that precede the measles rash",
+     "x": 618,
+     "y": 132,
+     "lx": 560,
+     "ly": 60
+    },
+    {
+     "name": "Roseola rash",
+     "accept": [
+      "roseola",
+      "roseola infantum",
+      "exanthema subitum"
+     ],
+     "function": "Blanching macules after 3-5 days of high fever (HHV-6/7)",
+     "x": 330,
+     "y": 210,
+     "lx": 450,
+     "ly": 200
+    },
+    {
+     "name": "Molluscum contagiosum",
+     "accept": [
+      "molluscum",
+      "molluscum papules"
+     ],
+     "function": "Pearly umbilicated poxvirus papules that spare palms and soles",
+     "x": 216,
+     "y": 262,
+     "lx": 130,
+     "ly": 230
+    },
+    {
+     "name": "Hand-foot-mouth vesicles",
+     "accept": [
+      "HFMD",
+      "hand foot mouth disease",
+      "hand-foot-mouth disease",
+      "HFMD vesicles",
+      "oval vesicles"
+     ],
+     "function": "Oval lesions with a red halo from coxsackievirus A16",
+     "x": 168,
+     "y": 348,
+     "lx": 95,
+     "ly": 400
+    },
+    {
+     "name": "Common wart",
+     "accept": [
+      "verruca vulgaris",
+      "wart"
+     ],
+     "function": "Verrucous papule from HPV 2 and 4 with black surface dots",
+     "x": 500,
+     "y": 340,
+     "lx": 560,
+     "ly": 290
+    },
+    {
+     "name": "Lacy reticulate rash",
+     "accept": [
+      "lacy rash",
+      "reticulate rash",
+      "reticular rash",
+      "lacelike rash"
+     ],
+     "function": "Later trunk and limb rash of fifth disease; flares with heat",
+     "x": 376,
+     "y": 394,
+     "lx": 460,
+     "ly": 440
+    },
+    {
+     "name": "Onychomadesis",
+     "accept": [
+      "nail shedding",
+      "proximal nail shedding"
+     ],
+     "function": "Delayed sequela 2-3 months after coxsackievirus infection",
+     "x": 665,
+     "y": 397,
+     "lx": 760,
+     "ly": 330
+    }
+   ]
+  }
+ ]
+}

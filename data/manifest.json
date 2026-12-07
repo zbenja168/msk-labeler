@@ -430,5 +430,37 @@
   "title": "Infestations, Bites, & Stings",
   "diagrams": 3,
   "labels": 25
+ },
+ {
+  "num": 56,
+  "week": 7,
+  "session": 1,
+  "title": "Bacterial Infections of the Skin and Soft Tissue",
+  "diagrams": 2,
+  "labels": 15
+ },
+ {
+  "num": 57,
+  "week": 7,
+  "session": 1,
+  "title": "Viral Infections of the Skin (1 of 2)",
+  "diagrams": 2,
+  "labels": 16
+ },
+ {
+  "num": 58,
+  "week": 7,
+  "session": 1,
+  "title": "Viral Infections of the Skin (2 of 2)",
+  "diagrams": 3,
+  "labels": 19
+ },
+ {
+  "num": 59,
+  "week": 7,
+  "session": 2,
+  "title": "Cutaneous Manifestations of Internal Disease",
+  "diagrams": 2,
+  "labels": 18
  }
 ]

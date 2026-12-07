@@ -1,0 +1,233 @@
+{
+ "brick": 59,
+ "title": "Cutaneous Manifestations of Internal Disease",
+ "diagrams": [
+  {
+   "title": "Skin cross-section: where internal-disease lesions sit (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><rect x=\"60\" y=\"290\" width=\"680\" height=\"170\" fill=\"#fbe7a8\" stroke=\"#b08d3a\" stroke-width=\"2\"/><ellipse cx=\"100\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"135\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"100\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"205\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"170\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"240\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"275\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"240\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"310\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"345\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"310\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"380\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"415\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"380\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"450\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"485\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"450\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"520\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"555\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"520\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"590\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"625\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"590\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"660\" cy=\"325\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"695\" cy=\"395\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><ellipse cx=\"660\" cy=\"440\" rx=\"30\" ry=\"22\" fill=\"#fdf1c7\" stroke=\"#d6b45c\" stroke-width=\"1.5\"/><rect x=\"60\" y=\"120\" width=\"680\" height=\"170\" fill=\"#f1d3b3\" stroke=\"#a87b55\" stroke-width=\"2\"/><path d=\"M60 70 L740 70 L740 118 Q715 132 690 118 Q665 104 640 118 Q615 132 590 118 Q565 104 540 118 Q515 132 490 118 Q465 104 440 118 Q415 132 390 118 Q365 104 340 118 Q315 132 290 118 Q265 104 240 118 Q215 132 190 118 Q165 104 140 118 Q115 132 90 118 Q75 110 60 118 Z\" fill=\"#e3a77f\" stroke=\"#8a4b2a\" stroke-width=\"2.5\"/><line x1=\"60\" y1=\"70\" x2=\"740\" y2=\"70\" stroke=\"#5c2e14\" stroke-width=\"4\"/><path d=\"M90 120 Q140 80 190 120 Z\" fill=\"#dbeafe\" stroke=\"#3b82f6\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"170\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"170\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"262\" cy=\"182\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"262\" cy=\"182\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"276\" cy=\"168\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"168\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"288\" cy=\"190\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"288\" cy=\"190\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"300\" cy=\"176\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"176\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"258\" cy=\"200\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"258\" cy=\"200\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"276\" cy=\"206\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"276\" cy=\"206\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"296\" cy=\"212\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"296\" cy=\"212\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"314\" cy=\"196\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"314\" cy=\"196\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"240\" cy=\"190\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"190\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"320\" cy=\"170\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"320\" cy=\"170\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"306\" cy=\"228\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"306\" cy=\"228\" r=\"1.6\" fill=\"#7c3aed\"/><circle cx=\"268\" cy=\"224\" r=\"5\" fill=\"#f8fafc\" stroke=\"#7c3aed\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"224\" r=\"1.6\" fill=\"#7c3aed\"/><ellipse cx=\"400\" cy=\"170\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"397\" cy=\"168\" r=\"2\" fill=\"#fff\"/><circle cx=\"404\" cy=\"172\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"424\" cy=\"166\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"421\" cy=\"164\" r=\"2\" fill=\"#fff\"/><circle cx=\"428\" cy=\"168\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"448\" cy=\"176\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"445\" cy=\"174\" r=\"2\" fill=\"#fff\"/><circle cx=\"452\" cy=\"178\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"410\" cy=\"196\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"407\" cy=\"194\" r=\"2\" fill=\"#fff\"/><circle cx=\"414\" cy=\"198\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"436\" cy=\"198\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"433\" cy=\"196\" r=\"2\" fill=\"#fff\"/><circle cx=\"440\" cy=\"200\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"460\" cy=\"202\" rx=\"12\" ry=\"10\" fill=\"#fde68a\" stroke=\"#ca8a04\" stroke-width=\"2\"/><circle cx=\"457\" cy=\"200\" r=\"2\" fill=\"#fff\"/><circle cx=\"464\" cy=\"204\" r=\"2\" fill=\"#fff\"/><ellipse cx=\"380\" cy=\"255\" rx=\"20\" ry=\"12\" fill=\"#2563eb\" stroke=\"#1e3a8a\" stroke-width=\"2.5\"/><circle cx=\"352\" cy=\"246\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"352\" cy=\"266\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"408\" cy=\"246\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"408\" cy=\"266\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"380\" cy=\"236\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"380\" cy=\"274\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"362\" cy=\"280\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"398\" cy=\"282\" r=\"3.5\" fill=\"#9333ea\"/><circle cx=\"345\" cy=\"232\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"415\" cy=\"280\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"420\" cy=\"236\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"340\" cy=\"280\" r=\"3\" fill=\"#dc2626\"/><rect x=\"520\" y=\"235\" width=\"120\" height=\"22\" rx=\"11\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"2.5\"/><rect x=\"566\" y=\"237\" width=\"40\" height=\"18\" rx=\"6\" fill=\"#3f0d0d\"/><rect x=\"606\" y=\"237\" width=\"32\" height=\"18\" rx=\"6\" fill=\"#d6b5a3\"/><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"3\"><path d=\"M560 150 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0\"/><path d=\"M560 170 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0\"/><path d=\"M560 190 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0\"/></g><circle cx=\"560\" cy=\"380\" r=\"26\" fill=\"#9ca3af\" stroke=\"#4b5563\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"380\" r=\"9\" fill=\"#dc2626\"/><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"14\"><text x=\"240\" y=\"60\">Skin surface</text><text x=\"600\" y=\"490\">Deep</text><text x=\"66\" y=\"490\">Schematic, not to scale</text></g>",
+   "labels": [
+    {
+     "name": "Epidermis",
+     "accept": [
+      "epidermal layer"
+     ],
+     "function": "Outer layer; stays intact at the rim of a pyoderma ulcer",
+     "x": 470,
+     "y": 95,
+     "lx": 470,
+     "ly": 30
+    },
+    {
+     "name": "Subepidermal blister",
+     "accept": [
+      "subepidermal split",
+      "subepidermal bulla"
+     ],
+     "function": "Split level of pemphigoid gestationis",
+     "x": 140,
+     "y": 108,
+     "lx": 140,
+     "ly": 30
+    },
+    {
+     "name": "Dermis",
+     "accept": [
+      "dermal layer"
+     ],
+     "function": "Layer infiltrated in the neutrophilic dermatoses",
+     "x": 160,
+     "y": 230
+    },
+    {
+     "name": "Neutrophilic infiltrate",
+     "accept": [
+      "neutrophils",
+      "dermal neutrophils",
+      "neutrophil infiltrate"
+     ],
+     "function": "Sterile cells of Sweet syndrome and pyoderma gangrenosum",
+     "x": 280,
+     "y": 192
+    },
+    {
+     "name": "Lipid-laden histiocytes",
+     "accept": [
+      "foam cells",
+      "lipid-containing histiocytes",
+      "xanthoma cells"
+     ],
+     "function": "Make up the yellow papules and nodules of xanthomas",
+     "x": 430,
+     "y": 185,
+     "lx": 430,
+     "ly": 140
+    },
+    {
+     "name": "Postcapillary venule",
+     "accept": [
+      "post-capillary venule",
+      "venule"
+     ],
+     "function": "Small-vessel vasculitis here gives round purpura",
+     "x": 380,
+     "y": 255
+    },
+    {
+     "name": "Thrombus",
+     "accept": [
+      "occlusive thrombus",
+      "clot",
+      "vessel occlusion"
+     ],
+     "function": "Occludes a vessel; causes retiform purpura and necrosis",
+     "x": 586,
+     "y": 246,
+     "lx": 586,
+     "ly": 272
+    },
+    {
+     "name": "Mucin",
+     "accept": [
+      "glycosaminoglycans",
+      "dermal mucin",
+      "GAG"
+     ],
+     "function": "Deposited in shin skin of treated Graves disease",
+     "x": 680,
+     "y": 170,
+     "lx": 700,
+     "ly": 215
+    },
+    {
+     "name": "Subcutaneous fat",
+     "accept": [
+      "subcutis",
+      "subcutaneous tissue",
+      "panniculus",
+      "hypodermis"
+     ],
+     "function": "Inflamed in erythema nodosum (a panniculitis)",
+     "x": 250,
+     "y": 400
+    },
+    {
+     "name": "Calcified arteriole",
+     "accept": [
+      "calcified subcutaneous arteriole",
+      "subcutaneous arteriole",
+      "arteriole"
+     ],
+     "function": "Media calcification in end-stage renal disease; fat necrosis",
+     "x": 560,
+     "y": 380,
+     "lx": 660,
+     "ly": 420
+    }
+   ]
+  },
+  {
+   "title": "Leg and foot ulcers by type and site (schematic)",
+   "viewBox": "0 0 800 500",
+   "svg": "<rect x=\"0\" y=\"0\" width=\"800\" height=\"500\" fill=\"#f8f5ee\"/><path d=\"M150 40 L240 40 C245 150 236 260 232 320 C250 360 300 378 360 392 C378 398 380 430 362 440 L140 440 C108 440 104 400 118 360 C130 320 142 250 150 40 Z\" fill=\"#f1d3b3\" stroke=\"#a87b55\" stroke-width=\"3\"/><ellipse cx=\"205\" cy=\"340\" rx=\"16\" ry=\"13\" fill=\"#ebc39c\" stroke=\"#a87b55\" stroke-width=\"2\"/><circle cx=\"212\" cy=\"345\" r=\"10\" fill=\"#7f1d1d\" stroke=\"#3f0d0d\" stroke-width=\"3\"/><circle cx=\"212\" cy=\"345\" r=\"4\" fill=\"#3f0d0d\"/><ellipse cx=\"116\" cy=\"412\" rx=\"9\" ry=\"14\" fill=\"#b91c1c\" stroke=\"#7f1d1d\" stroke-width=\"2\"/><g transform=\"translate(800,0) scale(-1,1)\"><path d=\"M150 40 L240 40 C245 150 236 260 232 320 C250 360 300 378 360 392 C378 398 380 430 362 440 L140 440 C108 440 104 400 118 360 C130 320 142 250 150 40 Z\" fill=\"#f1d3b3\" stroke=\"#a87b55\" stroke-width=\"3\"/><ellipse cx=\"205\" cy=\"340\" rx=\"16\" ry=\"13\" fill=\"#ebc39c\" stroke=\"#a87b55\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"280\" rx=\"44\" ry=\"52\" fill=\"#a16207\" fill-opacity=\"0.55\" stroke=\"none\"/><path d=\"M180 270 Q190 255 205 262 Q222 258 220 276 Q228 292 210 296 Q192 304 184 290 Q170 282 180 270 Z\" fill=\"#f87171\" stroke=\"#b91c1c\" stroke-width=\"2\"/><path d=\"M195 60 C175 90 215 110 195 140 C175 170 215 190 198 222\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M215 90 C232 110 205 130 222 160\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"438\" rx=\"24\" ry=\"9\" fill=\"#e7d9a8\" stroke=\"#a8a29e\" stroke-width=\"3\"/><ellipse cx=\"320\" cy=\"438\" rx=\"9\" ry=\"5\" fill=\"#7f1d1d\"/></g><g font-family=\"Segoe UI, sans-serif\" fill=\"#3b1d0a\" font-size=\"16\" font-weight=\"700\"><text x=\"150\" y=\"480\">Lateral view</text><text x=\"620\" y=\"480\">Medial view</text></g><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"460\" stroke=\"#d6cfc0\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/>",
+   "labels": [
+    {
+     "name": "Arterial ulcer",
+     "accept": [
+      "ischemic ulcer",
+      "arterial leg ulcer"
+     ],
+     "function": "Painful, deep, punched out; worse with exercise or elevation",
+     "x": 212,
+     "y": 345,
+     "lx": 300,
+     "ly": 300
+    },
+    {
+     "name": "Lateral malleolus",
+     "accept": [
+      "lateral ankle"
+     ],
+     "function": "Classic bony-prominence site of ischemic ulcers",
+     "x": 196,
+     "y": 334,
+     "lx": 90,
+     "ly": 300
+    },
+    {
+     "name": "Pressure injury",
+     "accept": [
+      "pressure ulcer",
+      "heel pressure ulcer",
+      "decubitus ulcer"
+     ],
+     "function": "Sustained pressure and shear over a bony prominence",
+     "x": 116,
+     "y": 412,
+     "lx": 60,
+     "ly": 450
+    },
+    {
+     "name": "Venous ulcer",
+     "accept": [
+      "venous stasis ulcer",
+      "venous leg ulcer",
+      "stasis ulcer"
+     ],
+     "function": "Painless, shallow, irregular; treated with compression",
+     "x": 600,
+     "y": 280
+    },
+    {
+     "name": "Hemosiderin staining",
+     "accept": [
+      "hemosiderosis",
+      "hyperpigmentation",
+      "hemosiderin"
+     ],
+     "function": "Brown pigment from leaked red cells around a stasis ulcer",
+     "x": 635,
+     "y": 250,
+     "lx": 700,
+     "ly": 230
+    },
+    {
+     "name": "Varicose veins",
+     "accept": [
+      "varicose vein",
+      "varicosities"
+     ],
+     "function": "Dilated superficial veins signaling venous insufficiency",
+     "x": 605,
+     "y": 140,
+     "lx": 700,
+     "ly": 120
+    },
+    {
+     "name": "Diabetic foot ulcer",
+     "accept": [
+      "neuropathic ulcer",
+      "diabetic ulcer",
+      "neuropathic foot ulcer"
+     ],
+     "function": "Painless; starts with lost sensation, may need amputation",
+     "x": 480,
+     "y": 438,
+     "lx": 470,
+     "ly": 395
+    },
+    {
+     "name": "Callus",
+     "accept": [
+      "callosity"
+     ],
+     "function": "Thickened skin rimming a plantar neuropathic ulcer",
+     "x": 500,
+     "y": 440,
+     "lx": 540,
+     "ly": 460
+    }
+   ]
+  }
+ ]
+}
